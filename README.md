@@ -94,9 +94,9 @@ run, `deploy/live-run/` stands up a real mail environment
 (docker-mailserver: Postfix + Dovecot) plus the CipherPost stack, in three
 TLS profiles (`modern` / `legacy-tolerant` / `deliberately-broken`):
 
-```bash
+```bash..... 
 cd deploy/live-run && bash start_lab.sh modern   # or legacy-tolerant | deliberately-broken
-```
+```....
 
 All ports bind to 127.0.0.1; the smoke test checks every mail port and the
 API. See `docs/live-run/setup.md` (setup + honest limits),

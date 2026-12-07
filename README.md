@@ -14,7 +14,8 @@ see it: a passive tool placed downstream of an on-path STARTTLS strip cannot
 see the original offer, so it reports absence of TLS plus any
 plaintext-continuation evidence — never a reconstruction of unseen bytes.
 CipherPost is pre-1.0: zero external pilots, no 30-day live run, no kind
-install run, no registry signing run (see Maturity below).
+install run, no registry signing run (see Maturity below).....
+
 
 ## Architecture
 
